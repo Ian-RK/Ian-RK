@@ -3,7 +3,7 @@
 ### 🎓 Computer Engineering & Cybersecurity Double Major @ Miami University
 **Specialized AI/ML Researcher | Cybersecurity-Minded Developer | Systems Enthusiast**
 
-I bridge the gap between hardware and high-level intelligence. From optimizing **OS concurrency in C++** to training **SVM models for precision agriculture**, I build systems that are efficient, secure, and data-driven. I am a proactive developer who believes that security isn't a "feature"—it's a foundation.
+I bridge the gap between hardware and high-level intelligence. From optimizing **OS concurrency in C++** to training **SVM models for precision agriculture**, I build systems that are efficient, secure, and data-driven. I am a proactive developer who believes that security isn't a "feature", it's a foundation.
 
 ---
 
