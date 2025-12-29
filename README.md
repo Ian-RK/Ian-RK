@@ -39,7 +39,7 @@ I bridge the gap between hardware and high-level intelligence. From optimizing *
 ## 🧠 Work Style & Philosophy
 > **"Build, Break, Secure."**
 
-* **Problem Solving:** I rely on version control (Git) to isolate regressions and use a methodical debugging approach—combining system logs with modern AI-assisted research to solve complex concurrency or ML issues.
+* **Problem Solving:** I rely on version control (Git) to isolate regressions and use a methodical debugging approach, combining system logs with modern AI-assisted research to solve complex concurrency or ML issues.
 * **Mindset:** I am constantly applying my Cybersecurity coursework (Software Security, Human/Org Security) to my development projects to ensure everything I build is resilient by design.
 
 ---
